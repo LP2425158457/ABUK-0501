@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ManifestFile>BusinessCommon_v9_tempptnodll.manifest</ManifestFile>
+  <ProductManifest>FINReport.manifest,KingdeePLMOyster.manifest</ProductManifest>
+  <SubPath>K3CloudClient</SubPath>
+  <IsPatch>true</IsPatch>
+  <IsCreateMenu>false</IsCreateMenu>
+  <OutputAssemblyFile>BusinessCommon_v9_tempptnodll.kdm</OutputAssemblyFile>
+  <DelayUpgrade>false</DelayUpgrade>
+  <ItemGroup />
+</Project>

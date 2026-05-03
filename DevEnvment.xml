@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DevEnvment xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <DownProject>
+    <ID>100134</ID>
+    <Name>V9.x-PT-163019[2026-02-26]</Name>
+    <Description>V9.x-PT-163019[2026-02-26]</Description>
+    <Pkgs>
+      <ProductPkg>
+        <PkgId>K3Cloud-DEV.9.0.78.3</PkgId>
+        <Version>9.0.78.3</Version>
+        <PkgUri>https://pkgsfile.open.kingdee.com/K3Cloud/Uploads/Packages/K3Cloud-DEV.9.0.78.3.kdpkg</PkgUri>
+        <Seq>0</Seq>
+      </ProductPkg>
+      <ProductPkg>
+        <PkgId>K3Cloud-DEV.9.1.728.3</PkgId>
+        <Version>9.1.728.3</Version>
+        <PkgUri>https://pkgsfile.open.kingdee.com/K3Cloud/Uploads/Packages/K3Cloud-DEV.9.1.728.3.kdpkg</PkgUri>
+        <Seq>1</Seq>
+      </ProductPkg>
+      <ProductPkg>
+        <PkgId>TempPatch_V9_BOS_20260226</PkgId>
+        <Version>9.1.728.3</Version>
+        <PkgUri>https://pkgsfile.open.kingdee.com/K3Cloud/Uploads/Packages/TempPatch_V9_BOS_20260226.kdpkg</PkgUri>
+        <Seq>2</Seq>
+      </ProductPkg>
+    </Pkgs>
+    <MainVersion>9.1</MainVersion>
+    <Version>9.1.728.3</Version>
+    <CloudShowVersion>9.1.0.20260226</CloudShowVersion>
+    <ProductEdition>E</ProductEdition>
+  </DownProject>
+  <IsInstall>true</IsInstall>
+  <AppId>374744</AppId>
+  <IsInit>false</IsInit>
+  <DevStartPath>C:\Program Files\IIS Express\iisexpress.exe</DevStartPath>
+  <IsX64>true</IsX64>
+  <PortNumber>0</PortNumber>
+  <CloudPath>D:\WorkSpace\ABUK\欧华二开项目0501\K3Cloud</CloudPath>
+  <IsManagerUrl>false</IsManagerUrl>
+  <ManagerUrl />
+  <IsSetProjectRef>true</IsSetProjectRef>
+  <IsLicUrl>false</IsLicUrl>
+  <LicUrl />
+  <IsUnAutoChangeSystem>false</IsUnAutoChangeSystem>
+</DevEnvment>

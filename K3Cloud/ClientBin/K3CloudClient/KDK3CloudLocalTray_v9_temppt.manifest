@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ManifestFile>KDK3CloudLocalTray_v9_temppt.manifest</ManifestFile>
+  <ProductManifest>KDK3CloudLocalTray_v9_pt.manifest</ProductManifest>
+  <ExeApp>Kingdee.BOS.XPF.LocalTray.exe</ExeApp>
+  <SubPath>K3CloudClient</SubPath>
+  <IsPatch>false</IsPatch>
+  <IsCreateMenu>false</IsCreateMenu>
+  <ExtType>Tray</ExtType>
+  <OutputAssemblyFile>KDK3CloudLocalTray_v9_temppt.kdm</OutputAssemblyFile>
+  <Version>7.0.0.0</Version>
+  <DelayUpgrade>false</DelayUpgrade>
+  <ItemGroup>
+    <Item Include="Kingdee.BOS.XPF.LocalTray.exe.deploy">
+      <TargetPath>Kingdee.BOS.XPF.LocalTray.exe</TargetPath>
+      <HashCode>27907B2C6F3E04C823C6909C2D8FD360C2941DC3</HashCode>
+      <ModifyDate>2026-04-16T20:57:52.5389748+08:00</ModifyDate>
+      <IsRegisterSelf>false</IsRegisterSelf>
+    </Item>
+    <Item Include="Kingdee.BOS.NotePrinting.dll.deploy">
+      <TargetPath>Kingdee.BOS.NotePrinting.dll</TargetPath>
+      <HashCode>01505053D14CAA5E38B7A725EE61DC95FDDD6CBB</HashCode>
+      <ModifyDate>2026-04-16T20:50:46.3379245+08:00</ModifyDate>
+      <IsRegisterSelf>false</IsRegisterSelf>
+    </Item>
+  </ItemGroup>
+</Project>

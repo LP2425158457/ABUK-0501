@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ManifestFile>DeskClient_v9_tempptnodll.manifest</ManifestFile>
+  <ProductManifest>DeskClient.manifest</ProductManifest>
+  <IconFile>DeskClient.ico</IconFile>
+  <ExeApp />
+  <SubPath>DeskClient</SubPath>
+  <IsPatch>false</IsPatch>
+  <IsCreateMenu>false</IsCreateMenu>
+  <ExtType>DESKClient</ExtType>
+  <OutputAssemblyFile>DeskClient_v9_tempptnodll.kdm</OutputAssemblyFile>
+  <Version>7.0.600.0</Version>
+  <DelayUpgrade>false</DelayUpgrade>
+  <ItemGroup />
+</Project>

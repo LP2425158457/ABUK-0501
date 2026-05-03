@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--MergeItemInfor Condition="/Project/Publisher" ParentNode="/Project" OpeType="AddOrUpdate" -->
+<!--MergeItemInfor Condition="/Project/SuiteName" ParentNode="/Project" OpeType="AddOrUpdate" -->
+<!--MergeItemInfor Condition="/Project/Product" ParentNode="/Project" OpeType="AddOrUpdate" -->
+<Project xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Publisher Text="金蝶AI星空">{2052:金蝶AI星空}{1033:KingdeeAIG}{3076:金蝶AI星空}</Publisher>
+  <SuiteName Text="金蝶AI星空客户端">{2052:金蝶AI星空客户端}{1033:KingdeeAIG Desktop}{3076:金蝶AI星空客户端}</SuiteName>
+  <Product Text="PLM云客户端">{2052:PLM云客户端}{1033:Kingdee PLM Client}{3076:PLM云客户端}</Product>
+</Project>

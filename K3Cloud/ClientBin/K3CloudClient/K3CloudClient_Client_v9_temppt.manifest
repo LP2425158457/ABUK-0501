@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ManifestFile>K3CloudClient_Client_v9_temppt.manifest</ManifestFile>
+  <ProductManifest>K3CloudClient_Client_v9_pt.manifest</ProductManifest>
+  <IconFile>K3CloudClient.ico</IconFile>
+  <ExeApp>Kingdee.BOS.XPF.App.exe</ExeApp>
+  <SubPath>K3CloudClient</SubPath>
+  <IsPatch>false</IsPatch>
+  <IsCreateMenu>true</IsCreateMenu>
+  <ExtType>WPFRUNTIME</ExtType>
+  <OutputAssemblyFile>K3CloudClient_Client_v9_temppt.kdm</OutputAssemblyFile>
+  <Version>7.0.0.0</Version>
+  <DelayUpgrade>false</DelayUpgrade>
+  <ItemGroup>
+    <Item Include="Kingdee.BOS.dll.deploy">
+      <TargetPath>Kingdee.BOS.dll</TargetPath>
+      <HashCode>27D9EE2F281CB1368FA74B75048A505136EB3132</HashCode>
+      <ModifyDate>2026-04-16T20:46:26.6596448+08:00</ModifyDate>
+      <IsRegisterSelf>false</IsRegisterSelf>
+    </Item>
+    <Item Include="Kingdee.BOS.Core.dll.deploy">
+      <TargetPath>Kingdee.BOS.Core.dll</TargetPath>
+      <HashCode>95B79E298CC2433C5918765DA533B8465950120A</HashCode>
+      <ModifyDate>2026-04-16T20:46:40.6777702+08:00</ModifyDate>
+      <IsRegisterSelf>false</IsRegisterSelf>
+    </Item>
+    <Item Include="Kingdee.BOS.Client.Core.dll.deploy">
+      <TargetPath>Kingdee.BOS.Client.Core.dll</TargetPath>
+      <HashCode>0D1629F7325A194B89CA8F3D97E763123573802B</HashCode>
+      <ModifyDate>2026-04-16T20:58:22.782157+08:00</ModifyDate>
+      <IsRegisterSelf>false</IsRegisterSelf>
+    </Item>
+    <Item Include="Kingdee.BOS.XPF.Component.dll.deploy">
+      <TargetPath>Kingdee.BOS.XPF.Component.dll</TargetPath>
+      <HashCode>C5DA837F8B6653D3DC034C34695A3CCC7DD82AAF</HashCode>
+      <ModifyDate>2026-04-16T20:59:39.1613805+08:00</ModifyDate>
+      <IsRegisterSelf>false</IsRegisterSelf>
+    </Item>
+    <Item Include="Kingdee.BOS.XPF.Controls.dll.deploy">
+      <TargetPath>Kingdee.BOS.XPF.Controls.dll</TargetPath>
+      <HashCode>D0427EB94158CC7F0C6F91202B7E9A0A33398218</HashCode>
+      <ModifyDate>2026-04-16T20:59:18.0297422+08:00</ModifyDate>
+      <IsRegisterSelf>false</IsRegisterSelf>
+    </Item>
+    <Item Include="Kingdee.BOS.XPF.App.exe.deploy">
+      <TargetPath>Kingdee.BOS.XPF.App.exe</TargetPath>
+      <HashCode>D8130908EFD6837AAFB8233240C771C04A422402</HashCode>
+      <ModifyDate>2026-04-16T20:59:52.7412555+08:00</ModifyDate>
+      <IsRegisterSelf>false</IsRegisterSelf>
+    </Item>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ManifestFile>KDK3CloudLocalTray_v9_tempptnodll.manifest</ManifestFile>
+  <ProductManifest>KDK3CloudLocalTray.manifest</ProductManifest>
+  <ExeApp>Kingdee.BOS.XPF.LocalTray.exe</ExeApp>
+  <SubPath>K3CloudClient</SubPath>
+  <IsPatch>false</IsPatch>
+  <IsCreateMenu>false</IsCreateMenu>
+  <ExtType>Tray</ExtType>
+  <OutputAssemblyFile>KDK3CloudLocalTray_v9_tempptnodll.kdm</OutputAssemblyFile>
+  <Version>7.0.0.0</Version>
+  <DelayUpgrade>false</DelayUpgrade>
+  <ItemGroup />
+</Project>

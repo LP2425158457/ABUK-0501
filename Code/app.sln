@@ -1,0 +1,4 @@
+﻿Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("0") = "ABUK.K3Cloud.Cas.BusinessPlugIn", "D:\WorkSpace\ABUK\欧华二开项目0501\Code\ABUK.K3Cloud.Cas.BusinessPlugIn\ABUK.K3Cloud.Cas.BusinessPlugIn.csproj","db1e8985-3cd4-408b-8005-ee147a4376bd"
+EndProject

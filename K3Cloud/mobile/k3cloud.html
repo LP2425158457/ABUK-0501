@@ -1,0 +1,371 @@
+﻿<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script src="../js/mobile/jquery/jquery.min.js" type="text/javascript"></script>
+    <script src="../js/mobile/jquery/jquery-migrate.min.js" type="text/javascript"></script>
+    <script src="_assets/js/clientcommon.js?v=1.0.0.2"></script>
+    <script src="_assets/js/layer.js"></script>
+    <script src="_assets/js/kdtranferroute.js?v=20210507" type="text/javascript"></script>   
+    <title></title>
+</head>
+<body width="100%">
+    <div class="back" style="display: none;">
+	  <div class="alert">
+        <div class="content">
+		  <div class="title">
+	        <p id="protocolTitle">标题</p>
+	      </div>
+		  <div class="protocol">
+            <p>
+                <span id="protocolContent">内容</span>
+                <a id="protocolLink" class="protocol-link"></a>
+            </p>
+		  </div>
+        </div>
+		<div class="btn">
+		  <button class="agree" id="agreeBtn">按钮</button>
+	    </div>
+	  </div>
+	 </div>
+    <div id="inittitle"></div>
+</body>
+
+<script type="text/javascript">
+    $.KDUtils.appUrl = "../"; 
+    var lcid = $.KDUtils.language.getLangLcid(); 
+
+    isShowProtocolForm(isShowProtocolFormCallback);
+
+function isShowProtocolFormCallback(isShow) {
+    if (isShow) {
+        // 需要协议弹窗，则用户接受协议后才可进入
+        loadProtocol();
+        $('.back').show();
+
+        // 接受协议
+        $('#agreeBtn').click(function() {
+            $('.back').hide();
+            localStorage.setItem("acceptCookie", true);
+
+            $("#inittitle").text(lcid == "1033" ? "Entering Kingdee AIG..." : "正在进入金蝶AI星空......");
+            run(lcid);
+        })
+    } else {
+        // 不需要协议弹窗，则直接进入
+        $("#inittitle").text(lcid == "1033" ? "Entering Kingdee AIG..." : "正在进入金蝶AI星空......");
+        setTimeout('run(' + lcid + ')', 100);
+    }
+}
+
+function run(lcid) {
+    var entryrole = getQueryParam("entryrole");
+    var appid = getQueryParam("appid");
+    var mainformid = getQueryParam("formId");
+    var mainformtype = getQueryParam("formType");
+    var ticket = getQueryParam("ticket");
+    var pkId= getQueryParam("pkId");
+    var acctid = getQueryParam("acctid");
+    var Lcid = getQueryParam("Lcid") || lcid;
+    var custparam = getQueryParam("custparam");
+    var xtContent = getQueryParam("xtContent", "", true);
+    var xtSignature = getQueryParam("xtSignature", "", true);
+    var screenWidth=window.innerWidth;
+    var screenHeight=window.innerHeight;
+    var deviceId;
+    var gsId, trLevel;//大数据采集
+    gsId = '';
+    trLevel = 0;
+        
+    
+    //此处云之家是减去45，微信是减去50
+    if (navigator.userAgent.indexOf("iOS") > -1) {
+        screenWidth = window.screen.availWidth;
+        screenHeight = window.screen.availHeight - 45;
+        var iosReg = /ios [1-9][0-9]+/ig;
+        if (iosReg.test(navigator.userAgent)) {
+            screenHeight = screenHeight - 20;
+        } 
+        // iPhone X、iPhone XS
+        var isIPhoneX = /iphone/gi.test(window.navigator.userAgent) && window.devicePixelRatio && window.devicePixelRatio === 3 && window.screen.width === 375 && window.screen.height === 812;
+        // iPhone XS Max
+        var isIPhoneXSMax = /iphone/gi.test(window.navigator.userAgent) && window.devicePixelRatio && window.devicePixelRatio === 3 && window.screen.width === 414 && window.screen.height === 896;
+        // iPhone XR
+        var isIPhoneXR = /iphone/gi.test(window.navigator.userAgent) && window.devicePixelRatio && window.devicePixelRatio === 2 && window.screen.width === 414 && window.screen.height === 896;
+        //解决iphonex底部适配问题  
+        if (isIPhoneX || isIPhoneXSMax || isIPhoneXR) {
+            screenHeight = screenHeight - 54;
+        }else if(screenHeight > window.innerHeight){
+			screenHeight = window.innerHeight;
+		}
+    }
+	
+	var strs= new Array(); //定义一数组 
+    strs=navigator.userAgent.split(";"); //字符分割  
+	for (i=0;i<strs.length ;i++ ) 
+	{  
+	    if (strs[i].indexOf("deviceId") > -1)
+		{
+			var deviceIdInfo=strs[i].split(":");
+			deviceId = deviceIdInfo[1];
+			break;
+		}
+	} 
+	
+	$("#inittitle").text(Lcid == "1033" ? "Entering Kingdee AIG..." : "正在进入金蝶AI星空......");
+    var pagePath = "dForm.aspx";
+    var url = '?entryrole='+entryrole+'&ScreenWidth='+screenWidth+'&ScreenHeight='+screenHeight+'&appid=' + appid + '&ticket=' + ticket ;
+    
+    var goUrl = function(){
+        if(pagePath){
+            url = pagePath + url;
+        }
+        if(mainformid)
+        {
+        url =  url + '&formId=' + mainformid;
+        }
+        if(mainformtype)
+        {
+        url =  url + '&formType=' +mainformtype;
+        }
+        if(pkId)
+        {
+        url =  url + '&pkId=' +pkId;
+        }
+        if(acctid)
+        {
+        url =  url + '&acctid=' +acctid;
+        }
+        if(Lcid)
+        {
+        url =  url + '&Lcid=' +Lcid;
+        }
+        if (!isEmpty(deviceId)) {
+            url = url + '&deviceId=' + deviceId;
+        }
+        if(custparam)
+        {
+        url =  url + '&custparam=' +custparam;
+        }
+        if (gsId) {
+            url = url + '&gsId=' + gsId;
+        }
+        if (trLevel) {
+            url = url + '&trLevel=' + trLevel;
+        }
+        if(xtContent){
+            url = url + '&xtContent=' + xtContent;
+        }
+        if(xtSignature){
+            url = url + '&xtSignature=' + xtSignature;
+        }
+        window.location.replace(url);
+    };
+
+    var goToXT = function(){
+        //debugger;
+        if("MOB_DistributionWFBill".toLocaleLowerCase() != mainformid.toLocaleLowerCase()){
+            goUrl();
+            return;
+        }
+        
+        try{
+            //分发表单特殊处理
+            var ajaxParam = {
+                methodName: 'DistributionWF',
+                acctId: acctid,
+                pkId: pkId,
+                custparam: custparam
+            };
+
+            $.ajax({
+                type: "get",
+                url: "../xmobile/DistributionWF.ashx",
+                data: ajaxParam,
+                dataType: "json",
+                timeout: 2000,
+                success: function(result){
+                    //debugger
+                    custparam = result.custparam || custparam;
+                    mainformid = result.formId || mainformid;
+                    pkId = result.pkId || pkId;
+                },
+                complete: function(XMLHttpRequest, textStatus){
+                    //debugger
+                    goUrl();
+                }
+            });
+        }catch(e){
+            goUrl();
+            return;
+        }
+    };
+            
+    try{
+        //路由调用
+        var routeParam = {
+            ajaxData:{
+                "data":{    
+                    formId: mainformid,
+                    formType: mainformtype || "mobileform",
+                    acctId: acctid,
+                    custparam: custparam,
+                    pkid: pkId
+                }    
+            },
+            success: function(result){
+                if(result && result.data){
+                    mainformid = result.data.formId || mainformid;
+                    mainformtype = result.data.formType || mainformtype;
+                    acctid = result.data.acctid || acctid;
+                    custparam = result.data.custparam || custparam;
+                    pkId = result.data.pkid || pkId;
+                    if(result.data.supportXMobile){
+                        pagePath = "../xmobile/cloud.html";
+                    }
+                }
+            },
+            complete: function(){
+                goToXT();
+            }
+        };
+        kdTanferRoute(routeParam);
+    }catch(e){
+        goToXT();
+    }
+}
+    
+function getQueryParam(name, defaultVal, useEscape) {
+    var reg = new RegExp("(^|&)" + name + "=([^&]*)(&|$)", "i");
+    var r = window.location.search.substr(1).match(reg);
+    if (r != null) {
+        return useEscape ? r[2] : unescape(r[2]);
+    }
+    
+    if (isEmpty(defaultVal))
+    {
+        defaultVal = '';
+    }
+
+    return defaultVal;
+}
+
+var isEmpty = function (param) {
+    if (param == null || typeof (param) == 'undefined' || param === '' || param === 'null') {
+        return true;
+    }
+    return false;
+}
+
+// 是否显示签署cookie协议弹窗
+function isShowProtocolForm(callback) {
+    var isShow = false;
+    $.ajax({
+        url: "../Kingdee.BOS.Web.HTML.Mobile.Mobile3rdPort.IsLoginVaildCookieTip,Kingdee.BOS.Web.HTML.kdma",
+        type: 'GET',
+        async: false,
+        dataType: 'json',
+        contentType: 'application/json; charset=utf-8',
+        success: function(data) {
+            // 接口返回需要签署协议，且本地没有签署过协议的记录，则需弹出协议弹窗
+            if (data && data.success && data.data && !localStorage.getItem('acceptCookie')) {
+                isShow = true;
+            }
+            callback(isShow);
+        },
+        error: function(msg) {
+            // 接口调用失败，则不弹出协议弹窗
+            isShow = false;
+            callback(isShow);
+        }
+    }); 
+}
+
+// 加载协议内容
+function loadProtocol() {
+    $('#protocolTitle').text($.KDUtils.language.get('0025645030049273', '应用Cookies使用声明'));
+    $('#protocolContent').text($.KDUtils.language.get('00215538000009914', '欢迎使用金蝶AI星空，为确保系统正常登录，我们将会在您的计算机或移动设备上存储Cookies等信息。此类信息仅用于实现会话保持，是登录系统所必需的，如不接受，将无法正常登录系统。请您确认接受后，继续访问金蝶AI星空。如需了解更多有关我们使用的各种Cookies的信息，请查阅'));
+    $('#protocolLink').text($.KDUtils.language.get('00215181000007439', '《Cookies政策》'));
+    $('#agreeBtn').text($.KDUtils.language.get('00215181000008654', '接受并继续'));
+
+    if (lcid == 2052 || lcid == 3076) {
+        $('#protocolLink').attr('href', 'http://open.kingdee.com/K3Cloud/Open/cookiespolicy_cn.html');
+    } else {
+        $('#protocolLink').attr('href', 'http://open.kingdee.com/K3Cloud/Open/cookiespolicy_en.html');
+    }
+}
+</script> 
+
+<style>
+.alert {
+    position: fixed;
+    bottom: 0;
+    background: white;
+}
+
+.content {
+    background: #fff;
+    padding-left: 24px;
+    padding-right: 24px;
+    padding-bottom: 10px;
+}
+
+.title {
+    font-weight: bold;
+    font-size: 18px;
+    text-align: center;
+    color: #212121;
+}
+
+.protocol {
+    line-height: 28px;
+    font-size: 16px;
+    word-break: break-all;
+    color: #212121;
+}
+
+.protocol-link {
+    text-decoration: none;
+}
+
+.back {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    font-family: PingFangSC-Regular, '\5FAE\8F6F\96C5\9ED1', 'Microsoft YaHei', Helvetica, STHeiTi, Sans-serif;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    border-top: 1px solid #e5e5e5;
+    padding: 6px 12px;
+}
+
+.disagree {
+    flex: 1;
+    margin-right: 12px;
+    line-height: 36px;
+    font-size: 14px;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    text-align: center;
+    color: #212121;
+    background: #fff;
+}
+
+.agree {
+    flex: 1;
+    line-height: 36px;
+    font-size: 14px;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    text-align: center;
+    color: #fff;
+    background: #276ff5;
+}
+</style>
+</html>

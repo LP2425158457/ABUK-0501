@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="renderer" content="webkit">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="X-UA-Compatible" content="chrome=1">
+    <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="format-detection" content="telephone=no,email=no">
+    <meta http-equiv="Expires" content="0" />
+	<meta http-equiv="Pragma" content="no-cache" />
+	<meta http-equiv="Cache-control" content="no-cache" />
+	<meta http-equiv="Cache" content="no-cache" />
+    <title>金蝶AI星空</title> 
+</head>
+<body>
+    <div id="app"></div>
+    <script src="./static/assets/components/jquery/jquery.min.js?t=1552024068696" type="text/javascript"></script> 
+</body>
+    <script type="text/javascript">
+		function wxAuth() {            
+			var entryrole = queryString("entryrole");
+			var formid = queryString("formId");
+			var formtype = queryString("formType");
+			var appid = queryString("appid");
+			var agentid = queryString("agentid");
+			var pkId = queryString("pkId");
+			var custparam = queryString("custparam");
+			var acctid = queryString("acctid");
+			var isdebug = queryString("isdebug");
+			var newstate = entryrole + "@@" + formid + "@@" + formtype + "@@" + appid + "@@" + agentid + "@@" + pkId + "@@" + custparam + "@@" + acctid + "@@" + isdebug;
+			var redirecturl = window.location.href;
+			var url = 'https://open.weixin.qq.com/connect/oauth2/authorize?appid=' + appid + '&redirect_uri=' + redirecturl + '&response_type=code&scope=snsapi_base&state=' + newstate + '#wechat_redirect';			
+			window.location.href= url;
+		}
+
+        $(function () {
+            var url = location.href;
+            var entryRole = queryString("entryrole").toLowerCase(); 
+            if (entryRole) {
+                //云之家
+                if (entryRole == "xt") {
+                    entryCloud("cloud", entryRole);
+                }
+				//钉钉
+                else if (entryRole == "dd") {
+                    //url = url.replace("cloud.html?", "index.html?v=1#/dingding?");
+                    //url = url.replace("cloud.mb", "index.mb#/dingding");
+					//toUrl(url);
+                    entryCloud("dingding", entryRole);
+                }
+				//企业微信
+                else if (entryRole == "ww" || entryRole == "wp") {
+					if(queryString("code")){
+					    // url = url.replace("cloud.html?", "index.html?v=1#/weixin?");
+					    // url = url.replace("cloud.mb", "index.mb#/weixin");
+						// toUrl(url);
+                        entryCloud("weixin", entryRole);
+					}
+					else {					
+						wxAuth();
+					}
+                }
+				//第三方签名授权登录
+                else if (entryRole == "oo") {
+                    // url = url.replace("cloud.html?", "index.html?v=1#/sign?");
+                    // url = url.replace("cloud.mb", "index.mb#/sign");
+					// toUrl(url);
+                    entryCloud("sign", entryRole);
+                }
+            }
+            return;
+        });
+        
+        function entryCloud(entryType, entryRole){
+            var url = location.href;
+            entryRole = entryRole || 'cloud';
+            var htmlPath = "index.html#/" + entryType;
+            var mbPath = "index.mb#/" + entryType;
+            url = url.replace("/cloud.html", "/" + htmlPath);
+            url = url.replace("/cloud.mb", "/" + mbPath);
+            try{
+                var search = location.search || "";
+                var formid = queryString("formId");
+                if(!search || "MOB_DistributionWFBill".toLocaleLowerCase() != formid.toLocaleLowerCase()){
+                    toUrl(url);
+                    return;
+                }
+                var querys = search.replace(/^[\?]/, '').split('&');
+                var pkId = queryString("pkId");
+                var custparam = queryString("custparam");
+                var acctid = queryString("acctid");
+                
+                //分发表单特殊处理
+                var ajaxParam = {
+                    methodName: 'DistributionWF',
+                    acctId: acctid,
+                    pkId: pkId,
+                    custparam: custparam
+                };
+
+                $.ajax({
+                    type: "get",
+                    url: "../xmobile/DistributionWF.ashx",
+                    data: ajaxParam,
+                    dataType: "json",
+                    timeout: 2000,
+                    success: function(result){
+                        //debugger
+                        var tempUrl;
+                        if(url.indexOf("/index.html") > 0){
+                            tempUrl = htmlPath + "?";
+                        }else if(url.indexOf("/index.mb") > 0){
+                            tempUrl = mbPath + "?";
+                        }
+                        if(tempUrl && querys){
+                            formid = result.formId || formid;
+                            pkId = result.pkId || pkId;
+                            custparam = result.custparam || custparam;
+                            
+                            for(var i=0;i<querys.length;i++){
+                                var item = querys[i];
+                                tempUrl += apendQuery(item);
+                            }
+                            tempUrl += addQuery("formId", formid);
+                            tempUrl += addQuery("pkId", pkId);
+                            tempUrl += addQuery("custparam", custparam);
+                            url = tempUrl;
+                            //console.log("tempUrl : " + tempUrl);
+                        }
+                    },
+                    complete: function(XMLHttpRequest, textStatus){
+                        toUrl(url);
+                    }
+                });
+            }catch(e){
+                toUrl(url);
+            }
+        }
+
+        function toUrl(url){
+            location.href = url;
+        }
+
+        function apendQuery(item, noSymbol){
+            var regName = new RegExp('(pkId)|(formId)|(custparam)=', 'i');
+            var name = item.match(regName);
+            if(name != null){
+                return '';
+            }else{
+                var symbol = '';
+                if(!noSymbol){
+                    symbol = '&';
+                }
+                return symbol + item;
+            }
+        }
+
+        function addQuery(name, val, noSymbol){
+            if(!val){
+                return '';
+            }
+            var symbol = '';
+            if(!noSymbol){
+                symbol = '&';
+            }
+            return symbol + name + "=" + val;
+        }
+
+        function queryString(name) {
+            var reg = new RegExp('(\\?|&)' + name + '=([^&]*)(&|$)', 'i');
+            var r = window.location.href.match(reg);
+            if (r != null) {
+                return unescape(r[2]) || "";
+            }
+            return "";
+        }
+    </script>
+</html>

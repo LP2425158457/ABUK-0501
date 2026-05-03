@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ManifestFile>BOSIDE_Client_X86-v9-tempptnodll.manifest</ManifestFile>
+  <ProductManifest>BOSIDE_X86.manifest</ProductManifest>
+  <IconFile>BOSIDE.ico</IconFile>
+  <ExeApp>Kingdee.BOS.IDE.exe</ExeApp>
+  <SubPath>K3CloudClientX86</SubPath>
+  <IsPatch>true</IsPatch>
+  <IsCreateMenu>true</IsCreateMenu>
+  <ExtType>BOSIDE</ExtType>
+  <OutputAssemblyFile>BOSIDE_Client_X86-v9-tempptnodll.kdm</OutputAssemblyFile>
+  <Version>7.0.0.0</Version>
+  <DelayUpgrade>false</DelayUpgrade>
+  <Publisher Text="金蝶云星空">{2052:金蝶云星空}{1033:KingdeeCloud Galaxy}{3076:金蝶云星空}</Publisher>
+  <SuiteName Text="金蝶云星空桌面端">{2052:金蝶云星空桌面端}{1033:KingdeeCloud Galaxy Desktop}{3076:金蝶云星空桌面端}</SuiteName>
+  <Product Text="金蝶云星空集成开发平台 X86">{2052:金蝶云星空集成开发平台 X86}{1033:KingdeeCloud Galaxy BOSIDE X86}{3076:金蝶云星空集成开发平台 X86}</Product>
+  <ItemGroup />
+</Project>

@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--MergeItemInfor Condition="/Project/ItemGroup/Item[@Include='K3CloudCommon_v9_temppt.manifest']" ParentNode="/Project/ItemGroup"   OpeType="AddOrUpdate" -->
+<Project xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ItemGroup>
+    <Item Include="K3CloudCommon_v9_temppt.manifest">
+      <ItemKind>Manifest</ItemKind>
+      <OpeType>Merge</OpeType>
+      <TargetPath>K3CloudCommon_v9_temppt.manifest</TargetPath>
+      <CompilerOutput>K3CloudClient_Client_X86_v9_pt_FOR_K3CloudCommon_v9_temppt.manifest</CompilerOutput>
+      <HashCode>CB89AAEF4BA960ED2E4355B7CC898E512D1BA790</HashCode>
+      <ModifyDate>2026-04-16T21:01:05.2849344+08:00</ModifyDate>
+    </Item>
+    <Item Include="K3CloudClient_Client_X86_v9_temppt.manifest">
+      <ItemKind>Manifest</ItemKind>
+      <OpeType>Merge</OpeType>
+      <TargetPath>K3CloudClient_Client_X86_v9_temppt.manifest</TargetPath>
+      <CompilerOutput>K3CloudClient_Client_X86_v9_pt_FOR_K3CloudClient_Client_X86_v9_temppt.manifest</CompilerOutput>
+      <HashCode>6B9B70EAFA0B6798E609FD5CEA39A101D6A528BD</HashCode>
+      <ModifyDate>2026-04-16T21:01:06.5507248+08:00</ModifyDate>
+    </Item>
+  </ItemGroup>
+</Project>

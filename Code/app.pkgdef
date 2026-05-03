@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<AssemblyModel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Id>a0d63ff9-4f7c-42cc-affa-e40cf84f1c60</Id>
+  <MasterId>K3Cloud</MasterId>
+  <Name>程序集包</Name>
+  <Developer>
+    <Id>ABUK</Id>
+    <DevCode>ABUK</DevCode>
+    <Level>1</Level>
+    <Name>ABUK</Name>
+  </Developer>
+  <RequiredPackages />
+  <ExclusivePackages />
+  <IsSuperPkg>false</IsSuperPkg>
+  <IncludedExtended>false</IncludedExtended>
+  <DevPhase>Unknown</DevPhase>
+  <CanBeStopped>false</CanBeStopped>
+  <DeployEdition>ALL</DeployEdition>
+  <PatchType>ALL</PatchType>
+  <Deploy>Business</Deploy>
+  <PackageCategory>FuncPackage</PackageCategory>
+  <IsReplace>true</IsReplace>
+  <LocaleId>0</LocaleId>
+  <Issues />
+  <Links />
+  <PreInstallMsg />
+  <AfterInstallMsg />
+  <PlugIns />
+  <KDServices>
+    <DataEntities />
+    <Contracts />
+    <ServiceHelpers />
+    <AppServices />
+    <Resources />
+  </KDServices>
+  <OtherComponents />
+  <TestPlugIns />
+  <Resources />
+  <BusinessPlugIns>
+    <KDComponent xsi:type="DotNetProjectComponent">
+      <Target>CompileAndPackage</Target>
+      <Name>ABUK.K3Cloud.Cas.BusinessPlugIn.csproj</Name>
+      <ComponentPath>ABUK.K3Cloud.Cas.BusinessPlugIn\ABUK.K3Cloud.Cas.BusinessPlugIn.csproj</ComponentPath>
+      <Type>Assembly</Type>
+      <OpeType>AddOrUpdate</OpeType>
+      <IsSign>false</IsSign>
+      <IsIgnoreError>false</IsIgnoreError>
+      <OutputPath>Bin</OutputPath>
+      <Condition />
+      <OutputAssemblyFile>ABUK.K3Cloud.Cas.BusinessPlugIn.dll</OutputAssemblyFile>
+      <GenerateManifests>false</GenerateManifests>
+      <ReferencePaths>
+        <string>..\..\K3Cloud\BIN</string>
+      </ReferencePaths>
+      <TargetPlatform />
+      <OtherOutputResources />
+      <SmartAssembly>false</SmartAssembly>
+      <Verbosity>quiet</Verbosity>
+      <FailRetryTime>0</FailRetryTime>
+    </KDComponent>
+  </BusinessPlugIns>
+</AssemblyModel>

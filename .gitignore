@@ -1,0 +1,17 @@
+# SVN
+.svn/
+
+# Build artifacts
+K3Cloud/BIN/
+*.dll
+*.exe
+*.pdb
+
+# IDE
+*.user
+*.suo
+.vs/
+
+# Temp
+*.tmp
+*.log

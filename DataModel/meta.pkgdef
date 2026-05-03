@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataModel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Id>9bad23f9-b370-411c-97d9-d0b0a409cb53</Id>
+  <MasterId>K3Cloud</MasterId>
+  <Name>元数据包</Name>
+  <Developer>
+    <Id>ABUK</Id>
+    <DevCode>ABUK</DevCode>
+    <Level>1</Level>
+    <Name>ABUK</Name>
+  </Developer>
+  <RequiredPackages />
+  <IsSuperPkg>false</IsSuperPkg>
+  <IncludedExtended>false</IncludedExtended>
+  <DevPhase>Unknown</DevPhase>
+  <CanBeStopped>false</CanBeStopped>
+  <DeployEdition>ALL</DeployEdition>
+  <PatchType>ALL</PatchType>
+  <Deploy>Business</Deploy>
+  <PackageCategory>FuncPackage</PackageCategory>
+  <IsReplace>true</IsReplace>
+  <LocaleId>0</LocaleId>
+  <BasedBOSPackageId>K3CloudV1.0_MuPan3_BOS_DM</BasedBOSPackageId>
+  <CommonScript>
+    <CommonScripts Seq="0">
+      <Scripts />
+    </CommonScripts>
+  </CommonScript>
+  <LinkBusinessObjects />
+  <BusinessObjects />
+  <ResourceObject />
+  <StartScript>
+    <SchemaScript Seq="0">
+      <Scripts />
+    </SchemaScript>
+    <ConsoleMenuScript Seq="0">
+      <Scripts />
+    </ConsoleMenuScript>
+    <SimpleDataScript Seq="0">
+      <Scripts />
+    </SimpleDataScript>
+    <DependentDataScript Seq="0">
+      <Scripts />
+    </DependentDataScript>
+    <PrepareDatas />
+  </StartScript>
+  <AutoUpdateTable>true</AutoUpdateTable>
+  <StopScript />
+</DataModel>

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunktips=self.webpackChunktips||[]).push([[260],{36350:function(t,s,e){e.r(s),s.default={title:{default:"金蝶AI星空提示"},tip:{paramMissing:"必要參數缺失，請聯絡系統管理員！"}}}}]);

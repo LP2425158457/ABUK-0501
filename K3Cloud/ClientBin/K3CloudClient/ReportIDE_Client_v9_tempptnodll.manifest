@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ManifestFile>ReportIDE_Client_v9_tempptnodll.manifest</ManifestFile>
+  <ProductManifest>ReportIDE.manifest</ProductManifest>
+  <IconFile>BOSIDE.ico</IconFile>
+  <ExeApp>Kingdee.BOS.ReportIDE.exe</ExeApp>
+  <SubPath>K3CloudClient</SubPath>
+  <IsPatch>true</IsPatch>
+  <IsCreateMenu>false</IsCreateMenu>
+  <ExtType>NOTEDESIGNER</ExtType>
+  <OutputAssemblyFile>ReportIDE_Client_v9_tempptnodll.kdm</OutputAssemblyFile>
+  <Version>7.0.0.0</Version>
+  <DelayUpgrade>false</DelayUpgrade>
+  <ItemGroup />
+</Project>

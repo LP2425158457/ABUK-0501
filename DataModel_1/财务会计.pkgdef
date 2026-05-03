@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataModel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Id>2b5c5bf1-9b46-4cb4-9422-224788faeee0</Id>
+  <MasterId>2b5c5bf1-9b46-4cb4-9422-224788faeee0</MasterId>
+  <Name>财务会计</Name>
+  <Developer>
+    <Id>ABUK</Id>
+    <DevCode>ABUK</DevCode>
+    <Level>1</Level>
+    <Name>ABUK</Name>
+  </Developer>
+  <RequiredPackages />
+  <IsSuperPkg>false</IsSuperPkg>
+  <IncludedExtended>false</IncludedExtended>
+  <DevPhase>Unknown</DevPhase>
+  <CanBeStopped>false</CanBeStopped>
+  <DeployEdition>ALL</DeployEdition>
+  <PatchType>ALL</PatchType>
+  <Deploy>Business</Deploy>
+  <PackageCategory>FuncPackage</PackageCategory>
+  <IsReplace>true</IsReplace>
+  <LocaleId>0</LocaleId>
+  <BasedBOSPackageId>K3CloudV1.0_MuPan3_BOS_DM</BasedBOSPackageId>
+  <CommonScript>
+    <CommonScripts Seq="0">
+      <Scripts />
+    </CommonScripts>
+  </CommonScript>
+  <LinkBusinessObjects>
+    <DynamicLinkBusinessObject>
+      <Target>CompileAndPackage</Target>
+      <Caption>出纳管理</Caption>
+      <Name>8</Name>
+      <ComponentPath>CN_8ec20097</ComponentPath>
+    </DynamicLinkBusinessObject>
+  </LinkBusinessObjects>
+  <BusinessObjects />
+  <ResourceObject />
+  <StartScript>
+    <SchemaScript Seq="0">
+      <Scripts />
+    </SchemaScript>
+    <ConsoleMenuScript Seq="0">
+      <Scripts>
+        <SqlScript Target="CompileAndPackage" ComponentPath="Start\BasicData\SimpleData\8_subsystem.sql" SqlSyntaxType="KSQL" Assertion="Semicolon" Seq="0" Id="8_subsystem.sql" UniqueScope="ISV" VerRule="ByContent" Level="0" Name="[子系统]出纳管理">[子系统]出纳管理</SqlScript>
+        <SqlScript Target="CompileAndPackage" ComponentPath="Start\BasicData\SimpleData\1_topclass.sql" SqlSyntaxType="KSQL" Assertion="Semicolon" Seq="0" Id="1_topclass.sql" UniqueScope="ISV" VerRule="ByContent" Level="0" Name="[业务领域]财务会计">[业务领域]财务会计</SqlScript>
+      </Scripts>
+    </ConsoleMenuScript>
+    <SimpleDataScript Seq="0">
+      <Scripts />
+    </SimpleDataScript>
+    <DependentDataScript Seq="0">
+      <Scripts />
+    </DependentDataScript>
+    <PrepareDatas />
+  </StartScript>
+  <AutoUpdateTable>true</AutoUpdateTable>
+  <StopScript />
+  <TopClassID>1</TopClassID>
+</DataModel>

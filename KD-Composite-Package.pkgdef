@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CompositePackage xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Id>ae96ff5b-ac9d-4cbd-adae-58311f746d66</Id>
+  <MasterId>K3Cloud</MasterId>
+  <Name>欧华二开项目0501</Name>
+  <Developer>
+    <Id>ABUK</Id>
+    <DevCode>ABUK</DevCode>
+    <Level>1</Level>
+    <Name>ABUK</Name>
+    <ISVType>Personal</ISVType>
+  </Developer>
+  <RequiredPackages />
+  <ExclusivePackages />
+  <IsSuperPkg>false</IsSuperPkg>
+  <IncludedExtended>false</IncludedExtended>
+  <DevPhase>Unknown</DevPhase>
+  <CanBeStopped>false</CanBeStopped>
+  <DeployEdition>ALL</DeployEdition>
+  <PatchType>ALL</PatchType>
+  <Deploy>Business</Deploy>
+  <PackageCategory>FuncPackage</PackageCategory>
+  <IsReplace>true</IsReplace>
+  <LocaleId>0</LocaleId>
+  <Issues />
+  <Links />
+  <PreInstallMsg />
+  <AfterInstallMsg />
+  <ChildPkgDefs>
+    <ChildExtPkgItem>
+      <Target>CompileAndPackage</Target>
+      <OutDir>AM</OutDir>
+      <Seq>0</Seq>
+      <Name>Assembly Package</Name>
+      <ComponentPath>Code\app.pkgdef</ComponentPath>
+      <Type>AssemblyModel</Type>
+    </ChildExtPkgItem>
+    <ChildExtPkgItem>
+      <Target>CompileAndPackage</Target>
+      <OutDir>DM</OutDir>
+      <Seq>0</Seq>
+      <Name>MetaData Package</Name>
+      <ComponentPath>DataModel\meta.pkgdef</ComponentPath>
+      <Type>DataModel</Type>
+    </ChildExtPkgItem>
+    <ChildExtPkgItem>
+      <Target>CompileAndPackage</Target>
+      <OutDir>财务会计</OutDir>
+      <Seq>0</Seq>
+      <Name>财务会计</Name>
+      <ComponentPath>DataModel_1\财务会计.pkgdef</ComponentPath>
+      <Type>DataModel</Type>
+    </ChildExtPkgItem>
+  </ChildPkgDefs>
+  <LinkPkgDefs />
+  <Children />
+  <Resources />
+  <InstallPlugIns />
+  <ChildPkgIds />
+</CompositePackage>

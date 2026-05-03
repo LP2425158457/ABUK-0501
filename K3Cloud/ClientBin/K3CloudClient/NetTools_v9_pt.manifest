@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--MergeItemInfor Condition="/Project/ItemGroup/Item[@Include='NetTools_Client_v9_temppt.manifest']" ParentNode="/Project/ItemGroup"   OpeType="AddOrUpdate" -->
+<Project xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ItemGroup>
+       <Item Include="NetTools_Client_v9_temppt.manifest">
+           <ItemKind>Manifest</ItemKind>
+           <OpeType>Merge</OpeType>
+           <TargetPath>NetTools_Client_v9_temppt.manifest</TargetPath>
+           <CompilerOutput>NetTools_v9_pt_FOR_NetTools_Client_v9_temppt.manifest</CompilerOutput>
+           <HashCode>1D62AA1A0553663642ACB51364FF7EB913BBFF23</HashCode>
+           <ModifyDate>2026-04-16T21:01:08.3634623+08:00</ModifyDate>
+       </Item>
+  </ItemGroup>
+</Project>

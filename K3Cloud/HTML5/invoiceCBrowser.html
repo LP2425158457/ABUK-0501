@@ -1,0 +1,80 @@
+﻿<html>
+<head>
+    <meta charset="UTF-8">
+    <title>金蝶AI星空</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=11" /> 
+    <meta name ="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no"/>
+    <script type="text/javascript">
+        if (document.addEventListener) {
+            window.addEventListener('load', f, false);
+        } else {
+            window.attachEvent('onload', f);
+        }
+        function f() {
+            function isWinOS() {
+                var platform = (navigator ? navigator.platform : '').toLowerCase();
+                return ((platform || "win").substr(0, 3) == 'win');
+            }
+
+            function isX64() {
+                var ret = ((navigator.userAgent.match(/x64/i) || []).length || 0) > 0;
+                return ret;
+            }
+            var url = "http://api.piaozone.com/m28/public/client/download?operatingSystemType=";
+            var paramVersion;
+            if (isWinOS()) {
+                paramVersion = "Win" + (isX64() ? "64" : "32");
+            } else {
+                paramVersion = "Mac";
+            }
+            url = url + paramVersion + "&release=";
+            var target = document.getElementById("_kddownloadUrl");
+            target.innerHTML = url;
+            target.href = url;
+        };
+    </script>
+    <style type="text/css">
+        body {
+            width: 100%; 
+            height: inherit;
+            overflow-x:hidden;
+        }
+        .imagedefault {
+           background-position: top; 
+           margin: 0px auto; 
+           width: 900px; 
+           text-align: left; 
+           color: rgb(102, 102, 102); 
+           line-height: 30px; 
+           padding-top: 169px; 
+           font-size: 14px; 
+           font-weight: 400; 
+           background-image: url("../images/biz/default/MainConsole/img_unfit_browser.png"); 
+           background-repeat: no-repeat;
+        }
+        .divContainer {
+            margin:auto;
+            width:100%;
+        }
+            .divContainer div
+            {
+                margin: auto;
+                margin-bottom: 10px;
+                width: 100%;
+            }
+    </style>
+</head>
+<body>
+    <div class="divContainer">
+        <div class="imagedefault"></div>
+        <div>按当前IE浏览器设置无法在客户端显示当前内容。</div>
+        <div>原因说明：本功能基于跨技术平台的嵌套方式实现，对IE浏览器版本和兼容模式有要求。</div>
+        <div>解决办法：</div>
+        <div>1、微软官网下载并安装IE11；</div>
+        <div>2、请去掉浏览器的兼容性设置，并设置完成后重启电脑后即可；</div>
+        <div>如果您不知如何设置兼容模式，请参考<a href="https://vip.kingdee.com/article/221577229019820288" target="_blank" style="color: #4281F6;">链接地址</a>。</div>
+        <div style="margin-bottom:20px">注意：使用本功能要求必须使用IE11，对于一些家庭版的操作系统不能安装升级到IE11，则不能在客户端使用本功能，请在HTML5端使用。</div>
+        <div>当无法正常收票时，请下载客户端小程序收票（下载链接：<a id="_kddownloadUrl" class="downloadUrl" target="_blank" style="color: #4281F6;cursor:pointer;"></a>）</div>
+    </div>
+</body>
+</html>

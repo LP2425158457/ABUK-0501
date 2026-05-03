@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ManifestFile>K3CloudCommon_v9_temppt.manifest</ManifestFile>
+  <ProductManifest>BOSIDE_Client_v9_pt.manifest,K3CloudClient_Client_v9_pt.manifest,KDSReport_v9_pt.manifest,ReportIDE_Client_v9_pt.manifest,K3CloudClient_Client_X86_v9_pt.manifest</ProductManifest>
+  <SubPath>K3CloudClient</SubPath>
+  <IsPatch>true</IsPatch>
+  <IsCreateMenu>false</IsCreateMenu>
+  <OutputAssemblyFile>K3CloudCommon_v9_temppt.kdm</OutputAssemblyFile>
+  <DelayUpgrade>false</DelayUpgrade>
+  <ItemGroup>
+    <Item Include="Kingdee.BOS.dll.deploy">
+      <TargetPath>Kingdee.BOS.dll</TargetPath>
+      <HashCode>27D9EE2F281CB1368FA74B75048A505136EB3132</HashCode>
+      <ModifyDate>2026-04-16T20:46:26.6596448+08:00</ModifyDate>
+      <IsRegisterSelf>false</IsRegisterSelf>
+    </Item>
+    <Item Include="Kingdee.BOS.Core.dll.deploy">
+      <TargetPath>Kingdee.BOS.Core.dll</TargetPath>
+      <HashCode>95B79E298CC2433C5918765DA533B8465950120A</HashCode>
+      <ModifyDate>2026-04-16T20:46:40.6777702+08:00</ModifyDate>
+      <IsRegisterSelf>false</IsRegisterSelf>
+    </Item>
+    <Item Include="Kingdee.BOS.Client.Core.dll.deploy">
+      <TargetPath>Kingdee.BOS.Client.Core.dll</TargetPath>
+      <HashCode>0D1629F7325A194B89CA8F3D97E763123573802B</HashCode>
+      <ModifyDate>2026-04-16T20:58:22.782157+08:00</ModifyDate>
+      <IsRegisterSelf>false</IsRegisterSelf>
+    </Item>
+    <Item Include="Kingdee.BOS.XPF.Component.dll.deploy">
+      <TargetPath>Kingdee.BOS.XPF.Component.dll</TargetPath>
+      <HashCode>C5DA837F8B6653D3DC034C34695A3CCC7DD82AAF</HashCode>
+      <ModifyDate>2026-04-16T20:59:39.1613805+08:00</ModifyDate>
+      <IsRegisterSelf>false</IsRegisterSelf>
+    </Item>
+    <Item Include="Kingdee.BOS.XPF.Controls.dll.deploy">
+      <TargetPath>Kingdee.BOS.XPF.Controls.dll</TargetPath>
+      <HashCode>D0427EB94158CC7F0C6F91202B7E9A0A33398218</HashCode>
+      <ModifyDate>2026-04-16T20:59:18.0297422+08:00</ModifyDate>
+      <IsRegisterSelf>false</IsRegisterSelf>
+    </Item>
+    <Item Include="Kingdee.BOS.NotePrinting.dll.deploy">
+      <TargetPath>Kingdee.BOS.NotePrinting.dll</TargetPath>
+      <HashCode>01505053D14CAA5E38B7A725EE61DC95FDDD6CBB</HashCode>
+      <ModifyDate>2026-04-16T20:50:46.3379245+08:00</ModifyDate>
+      <IsRegisterSelf>false</IsRegisterSelf>
+    </Item>
+    <Item Include="Kingdee.BOS.XPF.LocalTray.exe.deploy">
+      <TargetPath>Kingdee.BOS.XPF.LocalTray.exe</TargetPath>
+      <HashCode>27907B2C6F3E04C823C6909C2D8FD360C2941DC3</HashCode>
+      <ModifyDate>2026-04-16T20:57:52.5389748+08:00</ModifyDate>
+      <IsRegisterSelf>false</IsRegisterSelf>
+    </Item>
+    <Item Include="Kingdee.BOS.XPF.NetTools.dll.deploy">
+      <TargetPath>Kingdee.BOS.XPF.NetTools.dll</TargetPath>
+      <HashCode>39D2301E9228C65994F65076C851750EA75E4CE3</HashCode>
+      <ModifyDate>2026-04-16T20:58:16.1563077+08:00</ModifyDate>
+      <IsRegisterSelf>false</IsRegisterSelf>
+    </Item>
+    <Item Include="Kingdee.BOS.ServiceFacade.KDServiceClient.dll.deploy">
+      <TargetPath>Kingdee.BOS.ServiceFacade.KDServiceClient.dll</TargetPath>
+      <HashCode>4BBEB1FF75A7D31AC7CB211D9691DE7FFF0C285E</HashCode>
+      <ModifyDate>2026-04-16T20:47:53.609081+08:00</ModifyDate>
+      <IsRegisterSelf>false</IsRegisterSelf>
+    </Item>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ManifestFile>BOSIDE_Client_X86-v9-temppt.manifest</ManifestFile>
+  <ProductManifest>BOSIDE_X86_v9_pt.manifest</ProductManifest>
+  <IconFile>BOSIDE.ico</IconFile>
+  <ExeApp>Kingdee.BOS.IDE.exe</ExeApp>
+  <SubPath>K3CloudClientX86</SubPath>
+  <IsPatch>true</IsPatch>
+  <IsCreateMenu>true</IsCreateMenu>
+  <ExtType>BOSIDE</ExtType>
+  <OutputAssemblyFile>BOSIDE_Client_X86-v9-temppt.kdm</OutputAssemblyFile>
+  <Version>7.0.0.0</Version>
+  <DelayUpgrade>false</DelayUpgrade>
+  <Publisher Text="金蝶云星空">{2052:金蝶云星空}{1033:KingdeeCloud Galaxy}{3076:金蝶云星空}</Publisher>
+  <SuiteName Text="金蝶云星空桌面端">{2052:金蝶云星空桌面端}{1033:KingdeeCloud Galaxy Desktop}{3076:金蝶云星空桌面端}</SuiteName>
+  <Product Text="金蝶云星空集成开发平台 X86">{2052:金蝶云星空集成开发平台 X86}{1033:KingdeeCloud Galaxy BOSIDE X86}{3076:金蝶云星空集成开发平台 X86}</Product>
+  <ItemGroup>
+    <Item Include="Kingdee.BOS.NotePrinting.dll.deploy">
+      <TargetPath>Kingdee.BOS.NotePrinting.dll</TargetPath>
+      <HashCode>01505053D14CAA5E38B7A725EE61DC95FDDD6CBB</HashCode>
+      <ModifyDate>2026-04-16T20:50:46.3379245+08:00</ModifyDate>
+      <IsRegisterSelf>false</IsRegisterSelf>
+    </Item>
+    <Item Include="Kingdee.BOS.IDE.exe.deploy">
+      <TargetPath>Kingdee.BOS.IDE.exe</TargetPath>
+      <HashCode>527A25CCDFBC1B94FC83B30F92FEA480534E2CCC</HashCode>
+      <ModifyDate>2026-04-16T21:00:13.464525+08:00</ModifyDate>
+      <IsRegisterSelf>false</IsRegisterSelf>
+    </Item>
+    <Item Include="Kingdee.BOS.NotePrint.IDE.exe.deploy">
+      <TargetPath>Kingdee.BOS.NotePrint.IDE.exe</TargetPath>
+      <HashCode>3EF0C64E525069F0B68855567A270125DC9A4797</HashCode>
+      <ModifyDate>2026-04-16T21:00:20.106406+08:00</ModifyDate>
+      <IsRegisterSelf>false</IsRegisterSelf>
+    </Item>
+  </ItemGroup>
+</Project>

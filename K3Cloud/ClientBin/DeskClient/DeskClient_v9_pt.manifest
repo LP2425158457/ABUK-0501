@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--MergeItemInfor Condition="/Project/ItemGroup/Item[@Include='DeskClient_v9_temppt.manifest']" ParentNode="/Project/ItemGroup"   OpeType="AddOrUpdate" -->
+<Project xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ItemGroup>
+       <Item Include="DeskClient_v9_temppt.manifest">
+           <ItemKind>Manifest</ItemKind>
+           <OpeType>Merge</OpeType>
+           <TargetPath>DeskClient_v9_temppt.manifest</TargetPath>
+           <CompilerOutput>DeskClient_v9_pt_FOR_DeskClient_v9_temppt.manifest</CompilerOutput>
+           <HashCode>EF114D662DC5B247F2C8B0DA22E9DC0073C135CF</HashCode>
+           <ModifyDate>2026-04-16T21:01:01.1594025+08:00</ModifyDate>
+       </Item>
+  </ItemGroup>
+</Project>

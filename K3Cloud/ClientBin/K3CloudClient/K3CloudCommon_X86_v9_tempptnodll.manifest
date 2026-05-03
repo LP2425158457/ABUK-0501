@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ManifestFile>K3CloudCommon_X86_v9_tempptnodll.manifest</ManifestFile>
+  <ProductManifest>BOSIDE_X86.manifest,ReportIDE_X86.manifest</ProductManifest>
+  <SubPath>K3CloudClientX86</SubPath>
+  <IsPatch>false</IsPatch>
+  <IsCreateMenu>false</IsCreateMenu>
+  <OutputAssemblyFile>K3CloudCommon_X86_v9_tempptnodll.kdm</OutputAssemblyFile>
+  <DelayUpgrade>false</DelayUpgrade>
+  <ItemGroup />
+</Project>

@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ManifestFile>K3CloudClient_Client_X86_v9_temppt.manifest</ManifestFile>
+  <ProductManifest>K3CloudClient_Client_X86_v9_pt.manifest</ProductManifest>
+  <IconFile>K3CloudClient.ico</IconFile>
+  <ExeApp>Kingdee.BOS.XPF.App.exe</ExeApp>
+  <SubPath>K3CloudClientX86</SubPath>
+  <IsPatch>true</IsPatch>
+  <IsCreateMenu>true</IsCreateMenu>
+  <ExtType>WPFRUNTIME</ExtType>
+  <OutputAssemblyFile>K3CloudClient_Client_X86_v9_temppt.kdm</OutputAssemblyFile>
+  <Version>5.0.0.0</Version>
+  <DelayUpgrade>false</DelayUpgrade>
+  <Publisher Text="金蝶 K3 Cloud 智造服务平台">{2052:金蝶 K3 Cloud 智造服务平台}{1033:Kingdee K3 Cloud}{3076:金蝶 K3 Cloud 智造服務平臺}</Publisher>
+  <SuiteName Text="金蝶 K3 Cloud 客户端">{2052:金蝶 K3 Cloud 客户端}{1033:Kingdee K3 Cloud Client}{3076:金蝶 K3 Cloud 客護端}</SuiteName>
+  <Product Text="金蝶 K/3 Cloud 客户端 X86">{2052:金蝶 K/3 Cloud 客户端 X86}{1033:Kingdee K/3 Cloud Client X86}{3076:金蝶 K/3 Cloud 客護端 X86}</Product>
+  <ItemGroup>
+    <Item Include="Kingdee.BOS.XPF.App.exe.deploy">
+      <TargetPath>Kingdee.BOS.XPF.App.exe</TargetPath>
+      <HashCode>7F54238551EB78F2B0F4F3BC35F41E5B29023BC6</HashCode>
+      <ModifyDate>2026-04-16T21:00:49.2203544+08:00</ModifyDate>
+      <CompilerOutput>Kingdee.BOS.XPF.App_X86.exe.deploy</CompilerOutput>
+      <DeployFileName>Kingdee.BOS.XPF.App_X86.exe.deploy</DeployFileName>
+      <IsRegisterSelf>false</IsRegisterSelf>
+    </Item>
+  </ItemGroup>
+</Project>

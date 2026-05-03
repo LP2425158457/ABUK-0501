@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<KDSolution xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Id="d2c5d467-d024-4277-b911-369c8885d30d">
+  <VersionDealType />
+  <CompositePackageDef>
+    <Target>CompileAndPackage</Target>
+    <Seq>0</Seq>
+    <ComponentPath>KD-Composite-Package.pkgdef</ComponentPath>
+    <Type>CompositePackage</Type>
+  </CompositePackageDef>
+</KDSolution>

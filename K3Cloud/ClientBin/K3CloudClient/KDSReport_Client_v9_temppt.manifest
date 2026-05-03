@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ManifestFile>KDSReport_Client_v9_temppt.manifest</ManifestFile>
+  <ProductManifest>KDSReport_v9_pt.manifest</ProductManifest>
+  <IconFile>KDSReport.ico</IconFile>
+  <ExeApp>Kingdee.BOS.KDSReport.exe</ExeApp>
+  <SubPath>K3CloudClient</SubPath>
+  <IsPatch>false</IsPatch>
+  <IsCreateMenu>false</IsCreateMenu>
+  <ExtType>RPTIDE</ExtType>
+  <OutputAssemblyFile>KDSReport_Client_v9_temppt.kdm</OutputAssemblyFile>
+  <Version>7.0.0.0</Version>
+  <DelayUpgrade>false</DelayUpgrade>
+  <ItemGroup>
+    <Item Include="Kingdee.BOS.KDSReport.exe.deploy">
+      <TargetPath>Kingdee.BOS.KDSReport.exe</TargetPath>
+      <HashCode>49361BD03431F9FEFE6F1A2916E7C1CEFC99667F</HashCode>
+      <ModifyDate>2026-04-16T20:59:02.4939359+08:00</ModifyDate>
+      <IsRegisterSelf>false</IsRegisterSelf>
+    </Item>
+  </ItemGroup>
+</Project>

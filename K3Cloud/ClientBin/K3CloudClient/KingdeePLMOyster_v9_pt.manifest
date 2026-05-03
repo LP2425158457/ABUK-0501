@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--MergeItemInfor Condition="/Project/ItemGroup/Item[@Include='BusinessCommon_v9_temppt.manifest']" ParentNode="/Project/ItemGroup"   OpeType="AddOrUpdate" -->
+<Project xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ItemGroup>
+       <Item Include="BusinessCommon_v9_temppt.manifest">
+           <ItemKind>Manifest</ItemKind>
+           <OpeType>Merge</OpeType>
+           <TargetPath>BusinessCommon_v9_temppt.manifest</TargetPath>
+           <CompilerOutput>KingdeePLMOyster_v9_pt_FOR_BusinessCommon_v9_temppt.manifest</CompilerOutput>
+           <HashCode>BEE01509B48B3293E3C1CACCB22860F61A68E751</HashCode>
+           <ModifyDate>2026-04-16T21:01:02.6752189+08:00</ModifyDate>
+       </Item>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ManifestFile>K3CloudClient_Client_X86_v9_tempptnodll.manifest</ManifestFile>
+  <ProductManifest>K3CloudClient_X86.manifest</ProductManifest>
+  <IconFile>K3CloudClient.ico</IconFile>
+  <ExeApp>Kingdee.BOS.XPF.App.exe</ExeApp>
+  <SubPath>K3CloudClientX86</SubPath>
+  <IsPatch>true</IsPatch>
+  <IsCreateMenu>true</IsCreateMenu>
+  <ExtType>WPFRUNTIME</ExtType>
+  <OutputAssemblyFile>K3CloudClient_Client_X86_v9_tempptnodll.kdm</OutputAssemblyFile>
+  <Version>5.0.0.0</Version>
+  <DelayUpgrade>false</DelayUpgrade>
+  <Publisher Text="金蝶 K3 Cloud 智造服务平台">{2052:金蝶 K3 Cloud 智造服务平台}{1033:Kingdee K3 Cloud}{3076:金蝶 K3 Cloud 智造服務平臺}</Publisher>
+  <SuiteName Text="金蝶 K3 Cloud 客户端">{2052:金蝶 K3 Cloud 客户端}{1033:Kingdee K3 Cloud Client}{3076:金蝶 K3 Cloud 客護端}</SuiteName>
+  <Product Text="金蝶 K/3 Cloud 客户端 X86">{2052:金蝶 K/3 Cloud 客户端 X86}{1033:Kingdee K/3 Cloud Client X86}{3076:金蝶 K/3 Cloud 客護端 X86}</Product>
+  <ItemGroup />
+</Project>

@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ManifestFile>K3CloudCommon_X86_v9_temppt.manifest</ManifestFile>
+  <ProductManifest>BOSIDE_X86_v9_pt.manifest,ReportIDE_X86_v9_pt.manifest</ProductManifest>
+  <SubPath>K3CloudClientX86</SubPath>
+  <IsPatch>false</IsPatch>
+  <IsCreateMenu>false</IsCreateMenu>
+  <OutputAssemblyFile>K3CloudCommon_X86_v9_temppt.kdm</OutputAssemblyFile>
+  <DelayUpgrade>false</DelayUpgrade>
+  <ItemGroup>
+    <Item Include="Kingdee.BOS.dll.deploy">
+      <TargetPath>Kingdee.BOS.dll</TargetPath>
+      <HashCode>27D9EE2F281CB1368FA74B75048A505136EB3132</HashCode>
+      <ModifyDate>2026-04-16T20:46:26.6596448+08:00</ModifyDate>
+      <IsRegisterSelf>false</IsRegisterSelf>
+    </Item>
+    <Item Include="Kingdee.BOS.Core.dll.deploy">
+      <TargetPath>Kingdee.BOS.Core.dll</TargetPath>
+      <HashCode>95B79E298CC2433C5918765DA533B8465950120A</HashCode>
+      <ModifyDate>2026-04-16T20:46:40.6777702+08:00</ModifyDate>
+      <IsRegisterSelf>false</IsRegisterSelf>
+    </Item>
+    <Item Include="Kingdee.BOS.NotePrinting.dll.deploy">
+      <TargetPath>Kingdee.BOS.NotePrinting.dll</TargetPath>
+      <HashCode>01505053D14CAA5E38B7A725EE61DC95FDDD6CBB</HashCode>
+      <ModifyDate>2026-04-16T20:50:46.3379245+08:00</ModifyDate>
+      <IsRegisterSelf>false</IsRegisterSelf>
+    </Item>
+    <Item Include="Kingdee.BOS.ExcelPrint.Core.dll.deploy">
+      <TargetPath>Kingdee.BOS.ExcelPrint.Core.dll</TargetPath>
+      <HashCode>7D64A1E3F4D10074DEFAE37706D11AE0F770D440</HashCode>
+      <ModifyDate>2026-04-16T20:51:04.2003214+08:00</ModifyDate>
+      <IsRegisterSelf>false</IsRegisterSelf>
+    </Item>
+    <Item Include="Kingdee.BOS.ServiceFacade.KDServiceClient.dll.deploy">
+      <TargetPath>Kingdee.BOS.ServiceFacade.KDServiceClient.dll</TargetPath>
+      <HashCode>4BBEB1FF75A7D31AC7CB211D9691DE7FFF0C285E</HashCode>
+      <ModifyDate>2026-04-16T20:47:53.609081+08:00</ModifyDate>
+      <IsRegisterSelf>false</IsRegisterSelf>
+    </Item>
+    <Item Include="Kingdee.BOS.XPF.App.exe.deploy">
+      <TargetPath>Kingdee.BOS.XPF.App.exe</TargetPath>
+      <HashCode>7F54238551EB78F2B0F4F3BC35F41E5B29023BC6</HashCode>
+      <ModifyDate>2026-04-16T21:00:49.2203544+08:00</ModifyDate>
+      <CompilerOutput>Kingdee.BOS.XPF.App_X86.exe.deploy</CompilerOutput>
+      <DeployFileName>Kingdee.BOS.XPF.App_X86.exe.deploy</DeployFileName>
+      <IsRegisterSelf>false</IsRegisterSelf>
+    </Item>
+  </ItemGroup>
+</Project>

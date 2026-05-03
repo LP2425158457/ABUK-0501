@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--MergeItemInfor Condition="/Project/ItemGroup/Item[@Include='KDK3CloudLocalTray_v9_tempptnodll.manifest']" ParentNode="/Project/ItemGroup"   OpeType="AddOrUpdate" -->
+<Project xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ItemGroup>
+       <Item Include="KDK3CloudLocalTray_v9_tempptnodll.manifest">
+           <ItemKind>Manifest</ItemKind>
+           <OpeType>Merge</OpeType>
+           <TargetPath>KDK3CloudLocalTray_v9_tempptnodll.manifest</TargetPath>
+           <CompilerOutput>KDK3CloudLocalTray_FOR_KDK3CloudLocalTray_v9_tempptnodll.manifest</CompilerOutput>
+           <HashCode>C64DFF5D1701530E1523207479DDBA1A0D3B9423</HashCode>
+           <ModifyDate>2026-04-16T21:00:58.4871849+08:00</ModifyDate>
+       </Item>
+  </ItemGroup>
+</Project>
